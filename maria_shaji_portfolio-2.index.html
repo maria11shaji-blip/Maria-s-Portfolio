@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maria Shaji — Communications & Brand Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+/* ── Reset & Variables ────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:      #0F1E36;
+  --navy-mid:  #1A2F50;
+  --navy-lt:   #243660;
+  --gold:      #B8935A;
+  --gold-lt:   #D4AE78;
+  --gold-pale: #F0E4CE;
+  --ivory:     #FAF8F3;
+  --cream:     #F2EDE3;
+  --white:     #FFFFFF;
+  --dark:      #1C1C1C;
+  --grey:      #5A5A5A;
+  --grey-lt:   #9A9A9A;
+  --border:    #DDD8CE;
+
+  --ff-display: 'Cormorant Garamond', Georgia, serif;
+  --ff-body:    'DM Sans', sans-serif;
+  --ff-mono:    'DM Mono', monospace;
+
+  --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--ff-body);
+  background: var(--ivory);
+  color: var(--dark);
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+/* ── Navigation ──────────────────────────────────────────────────── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 48px;
+  height: 64px;
+  background: rgba(15, 30, 54, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(184, 147, 90, 0.2);
+  transition: all 0.3s var(--ease);
+}
+
+.nav-logo {
+  font-family: var(--ff-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: 0.02em;
+}
+
+.nav-logo span { color: var(--gold); }
+
+.nav-links {
+  display: flex; gap: 36px; list-style: none;
+}
+
+.nav-links a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(--gold-lt); }
+
+.nav-cta {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold) !important;
+  padding: 8px 20px;
+  font-size: 11px !important;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.2s !important;
+}
+.nav-cta:hover { background: var(--gold) !important; color: var(--navy) !important; }
+
+/* ── Hero ────────────────────────────────────────────────────────── */
+#hero {
+  min-height: 100vh;
+  background: var(--navy);
+  display: flex; align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 64px 0 0;
+}
+
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(184,147,90,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(184,147,90,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.hero-glow {
+  position: absolute;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(184,147,90,0.08) 0%, transparent 70%);
+  top: -100px; right: -100px;
+  pointer-events: none;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 48px;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 24px;
+}
+
+.hero-eyebrow-line {
+  width: 40px; height: 1px; background: var(--gold);
+}
+
+.hero-eyebrow span {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+h1.hero-name {
+  font-family: var(--ff-display);
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 300;
+  color: var(--white);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+h1.hero-name em {
+  font-style: italic;
+  color: var(--gold-lt);
+}
+
+.hero-title {
+  font-family: var(--ff-display);
+  font-size: 20px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 0.05em;
+  margin-bottom: 28px;
+}
+
+.hero-tagline {
+  font-size: 16px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+  max-width: 460px;
+  border-left: 2px solid var(--gold);
+  padding-left: 20px;
+  margin-bottom: 40px;
+  font-style: italic;
+  font-family: var(--ff-display);
+}
+
+.hero-chips {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin-bottom: 40px;
+}
+
+.chip {
+  border: 1px solid rgba(184,147,90,0.4);
+  color: var(--gold-lt);
+  padding: 6px 14px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.hero-actions {
+  display: flex; gap: 16px; align-items: center;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--navy);
+  padding: 14px 32px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.25s var(--ease);
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background: var(--gold-lt);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(184,147,90,0.3);
+}
+
+.btn-ghost {
+  color: rgba(255,255,255,0.7);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  display: flex; align-items: center; gap: 8px;
+  transition: color 0.2s;
+}
+
+.btn-ghost:hover { color: var(--gold-lt); }
+
+.btn-ghost::after {
+  content: '→';
+  transition: transform 0.2s;
+}
+.btn-ghost:hover::after { transform: translateX(4px); }
+
+/* Hero stats card */
+.hero-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(184,147,90,0.15);
+  padding: 36px;
+  backdrop-filter: blur(8px);
+}
+
+.hero-card-title {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 28px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(184,147,90,0.2);
+}
+
+.stat-row {
+  display: flex; flex-direction: column;
+  gap: 20px;
+}
+
+.stat-item {
+  display: flex; align-items: baseline; gap: 12px;
+}
+
+.stat-num {
+  font-family: var(--ff-display);
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1;
+  min-width: 90px;
+}
+
+.stat-num span { color: var(--gold); font-size: 20px; }
+
+.stat-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.4;
+}
+
+.hero-contact {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(184,147,90,0.15);
+  display: flex; flex-direction: column; gap: 8px;
+}
+
+.contact-line {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 12px; color: rgba(255,255,255,0.55);
+}
+
+.contact-dot {
+  width: 4px; height: 4px;
+  background: var(--gold);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 32px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+
+.scroll-text {
+  font-family: var(--ff-mono);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+}
+
+.scroll-line {
+  width: 1px; height: 40px;
+  background: linear-gradient(to bottom, rgba(184,147,90,0.6), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.4; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(1.2); }
+}
+
+/* ── Section Utility ─────────────────────────────────────────────── */
+section { padding: 96px 0; }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+
+.section-label {
+  display: flex; align-items: center; gap: 16px;
+  margin-bottom: 16px;
+}
+
+.section-label-line {
+  width: 32px; height: 1px; background: var(--gold);
+}
+
+.section-label span {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h2.section-title {
+  font-family: var(--ff-display);
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 300;
+  color: var(--navy);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h2.section-title em { font-style: italic; color: var(--gold); }
+
+h2.section-title-light {
+  font-family: var(--ff-display);
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 300;
+  color: var(--white);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h2.section-title-light em { color: var(--gold-lt); font-style: italic; }
+
+/* ── About ───────────────────────────────────────────────────────── */
+#about { background: var(--cream); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  margin-top: 52px;
+}
+
+.about-body p {
+  color: var(--grey);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.about-body p strong { color: var(--dark); font-weight: 600; }
+
+.about-details {
+  display: flex; flex-direction: column; gap: 0;
+}
+
+.detail-row {
+  display: flex;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  gap: 16px;
+}
+
+.detail-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  min-width: 100px;
+  padding-top: 2px;
+}
+
+.detail-val {
+  font-size: 14px;
+  color: var(--dark);
+  line-height: 1.5;
+}
+
+/* ── Metrics ─────────────────────────────────────────────────────── */
+#metrics {
+  background: var(--navy);
+  padding: 72px 0;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  border: 1px solid rgba(184,147,90,0.2);
+}
+
+.metric-item {
+  padding: 40px 24px;
+  text-align: center;
+  border-right: 1px solid rgba(184,147,90,0.15);
+  position: relative;
+  transition: background 0.3s;
+}
+
+.metric-item:last-child { border-right: none; }
+.metric-item:hover { background: rgba(184,147,90,0.05); }
+
+.metric-num {
+  font-family: var(--ff-display);
+  font-size: 44px;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.metric-num span { color: var(--gold); }
+
+.metric-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+
+/* ── Experience ──────────────────────────────────────────────────── */
+#experience { background: var(--ivory); }
+
+.experience-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0;
+  margin-top: 64px;
+  align-items: start;
+}
+
+.exp-timeline {
+  position: relative;
+  padding-right: 48px;
+  padding-top: 6px;
+}
+
+.exp-timeline::after {
+  content: '';
+  position: absolute;
+  right: 0; top: 8px; bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+}
+
+.exp-nav-item {
+  padding: 22px 0;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+
+.exp-nav-item:first-child { padding-top: 4px; }
+.exp-nav-item:last-child { border-bottom: none; }
+
+.exp-nav-item.active::after {
+  content: '';
+  position: absolute;
+  right: -49px; top: 50%;
+  transform: translateY(-50%);
+  width: 8px; height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+  border: 2px solid var(--ivory);
+  box-shadow: 0 0 0 1px var(--gold);
+}
+
+.exp-nav-year {
+  font-family: var(--ff-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.15em;
+  color: var(--grey-lt);
+  margin-bottom: 7px;
+}
+
+.exp-nav-company {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--grey);
+  transition: color 0.2s;
+  line-height: 1.4;
+}
+
+.exp-nav-item.active .exp-nav-company,
+.exp-nav-item:hover .exp-nav-company { color: var(--gold); }
+.exp-nav-item.active .exp-nav-year   { color: var(--gold); }
+
+.exp-content {
+  padding-left: 72px;
+}
+
+.exp-entry {
+  display: none;
+  animation: fadeIn 0.35s var(--ease);
+}
+
+.exp-entry.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.exp-header {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 14px;
+  gap: 24px;
+}
+
+.exp-role {
+  font-family: var(--ff-display);
+  font-size: 34px;
+  font-weight: 400;
+  color: var(--navy);
+  line-height: 1.15;
+}
+
+.exp-date {
+  font-family: var(--ff-mono);
+  font-size: 10.5px;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  padding: 8px 16px;
+  border: 1px solid rgba(184,147,90,0.3);
+  white-space: nowrap;
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+.exp-company-line {
+  font-size: 14px;
+  color: var(--grey);
+  margin-bottom: 36px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.6;
+}
+
+.exp-company-line strong { color: var(--gold); font-weight: 500; }
+
+.exp-bullets {
+  list-style: none;
+  display: flex; flex-direction: column; gap: 20px;
+}
+
+.exp-bullets li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 14.5px;
+  color: var(--grey);
+  line-height: 1.85;
+}
+
+.exp-bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 5px; height: 5px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+
+.exp-bullets li strong { color: var(--dark); font-weight: 600; }
+
+.exp-tags {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.exp-tag {
+  background: var(--cream);
+  color: var(--grey);
+  padding: 7px 16px;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border: 1px solid var(--border);
+}
+
+/* ── Case Study ──────────────────────────────────────────────────── */
+#case-study {
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+}
+
+#case-study::before {
+  content: 'SKT';
+  position: absolute;
+  font-family: var(--ff-display);
+  font-size: 280px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.02);
+  right: -20px; top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  letter-spacing: -0.05em;
+}
+
+.case-header {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 48px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.case-meta {
+  display: flex; flex-direction: column; gap: 12px;
+}
+
+.case-meta-row {
+  display: flex; align-items: center; gap: 12px;
+}
+
+.case-meta-label {
+  font-family: var(--ff-mono);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  min-width: 90px;
+}
+
+.case-meta-val {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+}
+
+.case-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: rgba(184,147,90,0.2);
+  border: 1px solid rgba(184,147,90,0.2);
+  margin-bottom: 48px;
+}
+
+.case-col {
+  padding: 36px 28px;
+  background: var(--navy);
+  transition: background 0.3s;
+}
+
+.case-col:hover { background: rgba(184,147,90,0.04); }
+
+.case-col-num {
+  font-family: var(--ff-display);
+  font-size: 48px;
+  font-weight: 600;
+  color: rgba(184,147,90,0.2);
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.case-col-title {
+  font-family: var(--ff-mono);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(184,147,90,0.2);
+}
+
+.case-col p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.8;
+}
+
+.case-results {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 1px solid rgba(184,147,90,0.2);
+}
+
+.case-result {
+  padding: 28px 20px;
+  text-align: center;
+  border-right: 1px solid rgba(184,147,90,0.15);
+}
+
+.case-result:last-child { border-right: none; }
+
+.case-result-num {
+  font-family: var(--ff-display);
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--gold-lt);
+  margin-bottom: 6px;
+}
+
+.case-result-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.04em;
+}
+
+/* ── Work Samples ────────────────────────────────────────────────── */
+#work-samples { background: var(--cream); }
+
+.samples-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  margin-top: 52px;
+  background: var(--border);
+}
+
+.sample-card {
+  background: var(--ivory);
+  padding: 36px;
+  transition: all 0.3s var(--ease);
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+}
+
+.sample-card::before {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+
+.sample-card:hover { background: var(--white); transform: translateY(-2px); }
+.sample-card:hover::before { transform: scaleX(1); }
+
+.sample-num {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.sample-type {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--grey-lt);
+  margin-bottom: 12px;
+}
+
+.sample-title {
+  font-family: var(--ff-display);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.sample-desc {
+  font-size: 13.5px;
+  color: var(--grey);
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+
+.sample-tags {
+  display: flex; flex-wrap: wrap; gap: 6px;
+}
+
+.sample-tag {
+  font-size: 10px;
+  color: var(--gold);
+  padding: 3px 10px;
+  border: 1px solid rgba(184,147,90,0.35);
+  letter-spacing: 0.04em;
+}
+
+/* ── Skills ──────────────────────────────────────────────────────── */
+#skills { background: var(--ivory); }
+
+.skills-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  margin-top: 52px;
+}
+
+.skills-group { margin-bottom: 32px; }
+
+.skills-category {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.skill-pills {
+  display: flex; flex-wrap: wrap; gap: 7px;
+}
+
+.skill-pill {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  padding: 5px 13px;
+  font-size: 12px;
+  color: var(--dark);
+  transition: all 0.2s;
+}
+
+.skill-pill:hover {
+  background: var(--gold-pale);
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+/* Education */
+.edu-item {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.edu-item:last-child { border-bottom: none; }
+
+.edu-degree {
+  font-family: var(--ff-display);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.edu-school {
+  font-size: 13px;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.edu-date {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  color: var(--grey-lt);
+  letter-spacing: 0.1em;
+  margin-bottom: 10px;
+}
+
+.edu-detail {
+  font-size: 13px;
+  color: var(--grey);
+  line-height: 1.7;
+}
+
+.cert-grid {
+  display: flex; flex-direction: column; gap: 0;
+  margin-top: 20px;
+}
+
+.cert-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--dark);
+}
+
+.cert-item::before {
+  content: '';
+  width: 6px; height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cert-year {
+  margin-left: auto;
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  color: var(--grey-lt);
+  letter-spacing: 0.1em;
+}
+
+/* ── Contact ─────────────────────────────────────────────────────── */
+#contact {
+  background: var(--navy);
+  padding: 96px 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.contact-body p {
+  color: rgba(255,255,255,0.55);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-top: 24px;
+  margin-bottom: 36px;
+}
+
+.contact-links {
+  display: flex; flex-direction: column; gap: 0;
+}
+
+.contact-item {
+  display: flex;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  gap: 20px;
+  align-items: center;
+}
+
+.contact-item-label {
+  font-family: var(--ff-mono);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  min-width: 80px;
+}
+
+.contact-item-val {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+}
+
+.availability-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(184,147,90,0.1);
+  border: 1px solid rgba(184,147,90,0.25);
+  padding: 10px 18px;
+  margin-top: 32px;
+}
+
+.badge-dot {
+  width: 6px; height: 6px;
+  background: #4ADE80;
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.badge-text {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.04em;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────── */
+footer {
+  background: var(--navy);
+  padding: 24px 48px;
+  border-top: 1px solid rgba(184,147,90,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-copy {
+  font-size: 11px;
+  color: rgba(255,255,255,0.25);
+  letter-spacing: 0.04em;
+}
+
+.footer-logo {
+  font-family: var(--ff-display);
+  font-size: 16px;
+  color: rgba(255,255,255,0.3);
+}
+
+.footer-logo span { color: var(--gold); }
+
+/* ── Reveal animations ───────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }
+
+/* ── Responsive ──────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  nav { padding: 0 24px; }
+  .nav-links { display: none; }
+  .hero-inner { grid-template-columns: 1fr; padding: 60px 24px; }
+  .hero-card { display: none; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .metrics-grid { grid-template-columns: repeat(3, 1fr); }
+  .experience-layout { grid-template-columns: 1fr; }
+  .exp-timeline { display: none; }
+  .exp-content { padding-left: 0; }
+  .exp-entry { display: block; margin-bottom: 40px; }
+  .case-three { grid-template-columns: 1fr; }
+  .case-results { grid-template-columns: repeat(2, 1fr); }
+  .samples-grid { grid-template-columns: 1fr; }
+  .skills-layout { grid-template-columns: 1fr; gap: 40px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+  .container { padding: 0 24px; }
+  section { padding: 64px 0; }
+  .case-header { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="nav-logo">Maria <span>Shaji</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#case-study">Case Study</a></li>
+    <li><a href="#work-samples">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <span>Communications &amp; Brand Specialist</span>
+      </div>
+      <h1 class="hero-name">Maria<br><em>Shaji</em></h1>
+      <p class="hero-title">MA · University of Leeds · 6+ Years Global Experience</p>
+      <p class="hero-tagline">
+        I transform complex messages into compelling narratives that build brands, earn trust, and drive real results.
+      </p>
+      <div class="hero-chips">
+        <span class="chip">Corporate Communications</span>
+        <span class="chip">Brand Management</span>
+        <span class="chip">Public Affairs &amp; Policy</span>
+        <span class="chip">UK · India · Global</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#case-study" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-card-title">Key Impact Metrics</div>
+      <div class="stat-row">
+        <div class="stat-item">
+          <div class="stat-num">55<span>%</span></div>
+          <div class="stat-label">Audience growth<br>in 7 months</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">£50<span>K+</span></div>
+          <div class="stat-label">Fundraising revenue<br>generated</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">25<span>%</span></div>
+          <div class="stat-label">Retention increase<br>at LVMH</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">98<span>%</span></div>
+          <div class="stat-label">Staff onboarding<br>success rate</div>
+        </div>
+      </div>
+      <div class="hero-contact">
+        <div class="contact-line"><div class="contact-dot"></div>m3shaji11@gmail.com</div>
+        <div class="contact-line"><div class="contact-dot"></div>linkedin.com/in/maria-shaji</div>
+        <div class="contact-line"><div class="contact-dot"></div>Open to Pan-India Relocation</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-text">Scroll</div>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="section-label reveal">
+      <div class="section-label-line"></div>
+      <span>About</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1">A communicator who<br><em>builds things that last</em></h2>
+    <div class="about-grid">
+      <div class="about-body reveal reveal-delay-2">
+        <p>Results-driven Communications &amp; Brand Specialist with <strong>6+ years of international experience</strong> spanning corporate communications, public relations, brand management, and digital marketing across the <strong>UK, India, and global markets</strong>.</p>
+        <p>Holder of an <strong>MA in Corporate Communication, PR &amp; Marketing from the University of Leeds</strong>, with proven expertise in integrated marketing communications, media relations, content strategy, and multi-channel campaign execution.</p>
+        <p>Having delivered measurable impact for non-profits, luxury retail brands, and digital agencies, I am returning to India to contribute my international perspective to the country's rapidly evolving communications landscape — where organisations are investing in storytelling, reputation, and public affairs like never before.</p>
+      </div>
+      <div class="about-details reveal reveal-delay-3">
+        <div class="detail-row">
+          <div class="detail-label">Location</div>
+          <div class="detail-val">Open to Pan-India Relocation · Immediate Availability</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">Experience</div>
+          <div class="detail-val">6+ Years · UK, India, USA, Global</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">Education</div>
+          <div class="detail-val">MA, University of Leeds<br>BA, Kristu Jayanti College</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">Targeting</div>
+          <div class="detail-val">Corporate Comms · Brand Management · Public Affairs</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">Languages</div>
+          <div class="detail-val">English (Fluent) · Malayalam (Native) · Hindi (Working)</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">Interests</div>
+          <div class="detail-val">Brand Storytelling · AI in Comms · Public Policy &amp; Media</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Metrics -->
+<section id="metrics">
+  <div class="container">
+    <div class="metrics-grid">
+      <div class="metric-item reveal">
+        <div class="metric-num">55<span>%</span></div>
+        <div class="metric-label">Audience Growth<br>in 7 Months</div>
+      </div>
+      <div class="metric-item reveal reveal-delay-1">
+        <div class="metric-num">£50<span>K+</span></div>
+        <div class="metric-label">Fundraising Revenue<br>Generated</div>
+      </div>
+      <div class="metric-item reveal reveal-delay-2">
+        <div class="metric-num">6<span>+</span></div>
+        <div class="metric-label">Years International<br>Experience</div>
+      </div>
+      <div class="metric-item reveal reveal-delay-3">
+        <div class="metric-num">98<span>%</span></div>
+        <div class="metric-label">Staff Onboarding<br>Success Rate</div>
+      </div>
+      <div class="metric-item reveal reveal-delay-4">
+        <div class="metric-num" style="font-size:28px; padding-top:8px;">BBC<span>&</span>ITV</div>
+        <div class="metric-label">National Media<br>Coverage Secured</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label reveal">
+      <div class="section-label-line"></div>
+      <span>Experience</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1">Six years of<br><em>international impact</em></h2>
+
+    <div class="experience-layout">
+      <div class="exp-timeline reveal reveal-delay-2">
+        <div class="exp-nav-item active" onclick="showExp(0, this)">
+          <div class="exp-nav-year">2025 — Present</div>
+          <div class="exp-nav-company">SKT Welfare UK</div>
+        </div>
+        <div class="exp-nav-item" onclick="showExp(1, this)">
+          <div class="exp-nav-year">2024 — 2025</div>
+          <div class="exp-nav-company">TAG Heuer LVMH</div>
+        </div>
+        <div class="exp-nav-item" onclick="showExp(2, this)">
+          <div class="exp-nav-year">2022 — 2023</div>
+          <div class="exp-nav-company">Frog Social</div>
+        </div>
+        <div class="exp-nav-item" onclick="showExp(3, this)">
+          <div class="exp-nav-year">2021 — 2022</div>
+          <div class="exp-nav-company">Aspire for Her</div>
+        </div>
+        <div class="exp-nav-item" onclick="showExp(4, this)">
+          <div class="exp-nav-year">2020 — 2022</div>
+          <div class="exp-nav-company">Saks Fifth Avenue</div>
+        </div>
+        <div class="exp-nav-item" onclick="showExp(5, this)">
+          <div class="exp-nav-year">2018 — 2020</div>
+          <div class="exp-nav-company">Kristu Jayanti College</div>
+        </div>
+      </div>
+
+      <div class="exp-content reveal reveal-delay-3">
+
+        <div class="exp-entry active" id="exp-0">
+          <div class="exp-header">
+            <div class="exp-role">Communication Executive</div>
+            <div class="exp-date">Feb 2025 — Present</div>
+          </div>
+          <div class="exp-company-line"><strong>SKT Welfare UK</strong> · Humanitarian Aid & Relief Non-Profit, UK</div>
+          <ul class="exp-bullets">
+            <li>Designed and executed integrated multi-channel communication strategies (web, email, social media), growing audience reach by <strong>55% in 7 months</strong>.</li>
+            <li>Authored 35+ press releases, campaign pages, and video scripts, directly generating <strong>£50,000+ in fundraising revenue</strong> through strategic brand messaging.</li>
+            <li>Managed reactive media enquiries and prepared spokesperson briefings for <strong>national press coverage on BBC and ITV</strong> — handling end-to-end media relations.</li>
+            <li>Implemented Asana &amp; Microsoft Teams as SME; developed SOPs and training materials achieving <strong>98% staff onboarding success</strong>.</li>
+            <li>Produced weekly horizon-scanning, media monitoring, and analytics reports to inform senior strategy and communications planning.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Media Relations</span>
+            <span class="exp-tag">Content Strategy</span>
+            <span class="exp-tag">Press Office</span>
+            <span class="exp-tag">Campaign Execution</span>
+            <span class="exp-tag">Asana · Teams</span>
+          </div>
+        </div>
+
+        <div class="exp-entry" id="exp-1">
+          <div class="exp-header">
+            <div class="exp-role">Sales & Marketing Associate</div>
+            <div class="exp-date">Apr 2024 — Jan 2025</div>
+          </div>
+          <div class="exp-company-line"><strong>TAG Heuer LVMH</strong> · Swiss Luxury Watch Brand, UK</div>
+          <ul class="exp-bullets">
+            <li>Developed personalised communications and CRM strategies for <strong>100+ HNI/VIP clients</strong> via Salesforce, improving repeat purchase rate and <strong>customer retention by 25%</strong>.</li>
+            <li>Produced high-quality product briefings and campaign materials for senior stakeholders, supporting luxury brand storytelling and high-value B2C sales conversations.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">CRM · Salesforce</span>
+            <span class="exp-tag">Luxury Brand</span>
+            <span class="exp-tag">B2C Communications</span>
+            <span class="exp-tag">Stakeholder Briefings</span>
+          </div>
+        </div>
+
+        <div class="exp-entry" id="exp-2">
+          <div class="exp-header">
+            <div class="exp-role">Digital Communications Intern</div>
+            <div class="exp-date">Nov 2022 — Mar 2023</div>
+          </div>
+          <div class="exp-company-line"><strong>Frog Social</strong> · Digital Marketing & Social Media Agency, UK</div>
+          <ul class="exp-bullets">
+            <li>Analysed social media performance data and restructured client content calendars to optimise brand engagement, achieving a <strong>20% uplift in audience engagement</strong>.</li>
+            <li>Designed reusable digital asset templates and workflow guides, <strong>improving team production consistency and output speed by 25%</strong>.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Social Media Strategy</span>
+            <span class="exp-tag">Content Calendars</span>
+            <span class="exp-tag">Performance Analytics</span>
+          </div>
+        </div>
+
+        <div class="exp-entry" id="exp-3">
+          <div class="exp-header">
+            <div class="exp-role">Junior Communications Assistant</div>
+            <div class="exp-date">Oct 2021 — Sep 2022</div>
+          </div>
+          <div class="exp-company-line"><strong>Aspire for Her</strong> · NGO, Women's Professional Development, India</div>
+          <ul class="exp-bullets">
+            <li>Planned and delivered SEO-optimised content calendars, increasing <strong>organic website traffic by 30%</strong> and <strong>email open rates by 40%</strong>.</li>
+            <li>Coordinated multi-stakeholder campaigns, successfully delivering <strong>6 national programmes</strong> on time and to brief across multiple digital channels.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">SEO Content</span>
+            <span class="exp-tag">Email Marketing</span>
+            <span class="exp-tag">Campaign Coordination</span>
+          </div>
+        </div>
+
+        <div class="exp-entry" id="exp-4">
+          <div class="exp-header">
+            <div class="exp-role">Internal Communications Specialist</div>
+            <div class="exp-date">Nov 2020 — Aug 2022</div>
+          </div>
+          <div class="exp-company-line"><strong>Saks Fifth Avenue</strong> · Luxury Retail & Global E-Commerce, USA</div>
+          <ul class="exp-bullets">
+            <li>Produced 50+ internal newsletters, policy updates, and leadership messages for a <strong>workforce of 1,000+ employees</strong>, achieving <strong>95% message awareness</strong>.</li>
+            <li>Redesigned content publishing workflows, cutting average turnaround time by <strong>35%</strong> without compromising accuracy or brand standards.</li>
+            <li>Simplified complex operational and policy information into clear, accessible communications aligned with brand tone of voice.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Internal Comms</span>
+            <span class="exp-tag">Newsletters</span>
+            <span class="exp-tag">Workflow Design</span>
+            <span class="exp-tag">Brand Voice</span>
+          </div>
+        </div>
+
+        <div class="exp-entry" id="exp-5">
+          <div class="exp-header">
+            <div class="exp-role">Student Communication & Engagement Coordinator</div>
+            <div class="exp-date">Jan 2018 — Oct 2020</div>
+          </div>
+          <div class="exp-company-line"><strong>Kristu Jayanti College</strong> · Higher Education Institution, India</div>
+          <ul class="exp-bullets">
+            <li>Managed student-facing communications across the full academic lifecycle via portal and internal email channels.</li>
+            <li>Maintained relationships with 10+ department heads, <strong>reducing information delays by 25%</strong> across campus-wide announcements.</li>
+            <li>Supported evaluation of communications effectiveness through student focus groups and feedback data analysis.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Stakeholder Engagement</span>
+            <span class="exp-tag">Internal Comms</span>
+            <span class="exp-tag">Data Analysis</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Case Study -->
+<section id="case-study">
+  <div class="container">
+    <div class="case-header">
+      <div>
+        <div class="section-label reveal">
+          <div class="section-label-line"></div>
+          <span>Featured Case Study</span>
+        </div>
+        <h2 class="section-title-light reveal reveal-delay-1">Building a<br><em>communications engine</em><br>from the ground up</h2>
+      </div>
+      <div class="case-meta reveal reveal-delay-2">
+        <div class="case-meta-row">
+          <div class="case-meta-label">Organisation</div>
+          <div class="case-meta-val">SKT Welfare UK</div>
+        </div>
+        <div class="case-meta-row">
+          <div class="case-meta-label">Sector</div>
+          <div class="case-meta-val">Humanitarian Aid & Relief</div>
+        </div>
+        <div class="case-meta-row">
+          <div class="case-meta-label">Role</div>
+          <div class="case-meta-val">Communication Executive</div>
+        </div>
+        <div class="case-meta-row">
+          <div class="case-meta-label">Period</div>
+          <div class="case-meta-val">Feb 2025 – Present</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-three reveal">
+      <div class="case-col">
+        <div class="case-col-num">01</div>
+        <div class="case-col-title">The Challenge</div>
+        <p>When I joined SKT Welfare UK, the organisation had vital humanitarian work to share but no structured communications engine to amplify it. No consistent brand voice, no media strategy, and no system for turning impact into stories that donors actually respond to.</p>
+      </div>
+      <div class="case-col">
+        <div class="case-col-num">02</div>
+        <div class="case-col-title">What I Did</div>
+        <p>I built their multi-channel communications strategy from the ground up — crafting press releases, campaign narratives, and video scripts that moved people to act. I managed all media enquiries, prepared spokesperson briefings, and implemented Asana workflows that transformed how the team operated.</p>
+      </div>
+      <div class="case-col">
+        <div class="case-col-num">03</div>
+        <div class="case-col-title">The Impact</div>
+        <p>Within 7 months, audience reach grew 55%, campaigns directly generated over £50,000 in fundraising revenue, and the organisation secured national coverage on BBC and ITV. What I'm most proud of isn't the numbers — it's that real people donated because of stories I helped tell.</p>
+      </div>
+    </div>
+
+    <div class="case-results reveal">
+      <div class="case-result">
+        <div class="case-result-num">55%</div>
+        <div class="case-result-label">Audience Growth</div>
+      </div>
+      <div class="case-result">
+        <div class="case-result-num">£50K+</div>
+        <div class="case-result-label">Fundraising Revenue</div>
+      </div>
+      <div class="case-result">
+        <div class="case-result-num">BBC & ITV</div>
+        <div class="case-result-label">National Coverage</div>
+      </div>
+      <div class="case-result">
+        <div class="case-result-num">98%</div>
+        <div class="case-result-label">Team Onboarding</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Work Samples -->
+<section id="work-samples">
+  <div class="container">
+    <div class="section-label reveal">
+      <div class="section-label-line"></div>
+      <span>Work Samples</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1">Work that<br><em>speaks for itself</em></h2>
+    <div class="samples-grid reveal reveal-delay-2">
+      <div class="sample-card">
+        <div class="sample-num">01</div>
+        <div class="sample-type">Press Releases</div>
+        <div class="sample-title">National Media Campaign — SKT Welfare UK</div>
+        <p class="sample-desc">Authored a series of 35+ press releases and media pitches for SKT Welfare UK's humanitarian fundraising campaign. Tailored messaging for national broadcast and print media, securing coverage on BBC and ITV. Managed the full media relations cycle including spokesperson briefings and reactive enquiries.</p>
+        <div class="sample-tags">
+          <span class="sample-tag">Media Relations</span>
+          <span class="sample-tag">Press Office</span>
+          <span class="sample-tag">Spokesperson Briefing</span>
+        </div>
+      </div>
+      <div class="sample-card">
+        <div class="sample-num">02</div>
+        <div class="sample-type">Campaign Results</div>
+        <div class="sample-title">Multi-Channel Fundraising — 55% Audience Growth</div>
+        <p class="sample-desc">Designed and executed an integrated campaign across web, email, and social media to drive donor acquisition and engagement. Combined long-form storytelling, video scripting, and data-led email sequences to achieve 55% audience growth in 7 months and generate £50,000+ in direct fundraising revenue.</p>
+        <div class="sample-tags">
+          <span class="sample-tag">Campaign Strategy</span>
+          <span class="sample-tag">Email Marketing</span>
+          <span class="sample-tag">Analytics</span>
+        </div>
+      </div>
+      <div class="sample-card">
+        <div class="sample-num">03</div>
+        <div class="sample-type">Social Media Content</div>
+        <div class="sample-title">Content Calendar Restructure — Frog Social</div>
+        <p class="sample-desc">Analysed social media performance across multiple client accounts and restructured content calendars to align with audience behaviour and platform algorithms. Designed reusable template frameworks in Canva and Adobe Creative Suite, delivering a 20% uplift in client engagement within two months.</p>
+        <div class="sample-tags">
+          <span class="sample-tag">Social Strategy</span>
+          <span class="sample-tag">Content Calendars</span>
+          <span class="sample-tag">Canva / Adobe</span>
+        </div>
+      </div>
+      <div class="sample-card">
+        <div class="sample-num">04</div>
+        <div class="sample-type">Internal Communications</div>
+        <div class="sample-title">Employee Comms Programme — Saks Fifth Avenue</div>
+        <p class="sample-desc">Produced a sustained programme of 50+ internal newsletters, policy communications, and leadership messages for a workforce of 1,000+ employees. Redesigned publishing workflows to cut turnaround time by 35% while achieving 95% message awareness across all channels.</p>
+        <div class="sample-tags">
+          <span class="sample-tag">Internal Comms</span>
+          <span class="sample-tag">Newsletters</span>
+          <span class="sample-tag">Workflow Design</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills & Education -->
+<section id="skills">
+  <div class="container">
+    <div class="section-label reveal">
+      <div class="section-label-line"></div>
+      <span>Skills & Education</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1">Expertise built<br><em>across three continents</em></h2>
+
+    <div class="skills-layout">
+      <div class="reveal reveal-delay-2">
+        <div class="skills-group">
+          <div class="skills-category">Communications & PR</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Corporate Communications</span>
+            <span class="skill-pill">Public Relations</span>
+            <span class="skill-pill">Media Relations</span>
+            <span class="skill-pill">Press Office</span>
+            <span class="skill-pill">Crisis Communications</span>
+            <span class="skill-pill">Stakeholder Engagement</span>
+            <span class="skill-pill">Internal Communications</span>
+            <span class="skill-pill">Gov & Regulatory Affairs</span>
+          </div>
+        </div>
+        <div class="skills-group">
+          <div class="skills-category">Brand & Marketing</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Brand Management</span>
+            <span class="skill-pill">Brand Building</span>
+            <span class="skill-pill">Integrated Marketing (IMC)</span>
+            <span class="skill-pill">Campaign Planning</span>
+            <span class="skill-pill">Brand Equity</span>
+            <span class="skill-pill">Reputation Management</span>
+            <span class="skill-pill">ATL/BTL Strategy</span>
+          </div>
+        </div>
+        <div class="skills-group">
+          <div class="skills-category">Digital & Content</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Content Strategy</span>
+            <span class="skill-pill">SEO/SEM</span>
+            <span class="skill-pill">Social Media Marketing</span>
+            <span class="skill-pill">Email Marketing</span>
+            <span class="skill-pill">Copywriting</span>
+            <span class="skill-pill">Video Scripting</span>
+            <span class="skill-pill">CMS / WordPress</span>
+          </div>
+        </div>
+        <div class="skills-group">
+          <div class="skills-category">Analytics & Tools</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Google Analytics</span>
+            <span class="skill-pill">Salesforce CRM</span>
+            <span class="skill-pill">Mailchimp</span>
+            <span class="skill-pill">Hootsuite</span>
+            <span class="skill-pill">Adobe Creative Suite</span>
+            <span class="skill-pill">Canva</span>
+            <span class="skill-pill">HubSpot</span>
+            <span class="skill-pill">Asana</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-3">
+        <div class="skills-category" style="margin-bottom:16px;">Education</div>
+        <div class="edu-item">
+          <div class="edu-degree">MA Corporate Communication, PR & Marketing</div>
+          <div class="edu-school">University of Leeds, UK</div>
+          <div class="edu-date">SEP 2022 — NOV 2023</div>
+          <div class="edu-detail">Corporate Reputation Management · Digital Communications Strategy · Integrated Marketing Communications · Public Relations. Dissertation: Impact of AI-powered chatbots on customer satisfaction in communications and PR.</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">BA Journalism, Political Science & English Literature</div>
+          <div class="edu-school">Kristu Jayanti College, India</div>
+          <div class="edu-date">JUN 2017 — DEC 2020</div>
+          <div class="edu-detail">Communication Theory · Media & Society · Advertising & PR · Digital Media Production. Final Year Project: Competitive content analysis of 250 articles to define B2B content strategies.</div>
+        </div>
+
+        <div class="skills-category" style="margin-top:32px; margin-bottom:12px;">Certifications</div>
+        <div class="cert-grid">
+          <div class="cert-item">Google Analytics Certification <span class="cert-year">2025</span></div>
+          <div class="cert-item">Asana Workflow Specialist <span class="cert-year">2025</span></div>
+          <div class="cert-item">GDPR Certification <span class="cert-year">2025</span></div>
+          <div class="cert-item">Google Project Manager Certification <span class="cert-year">2023</span></div>
+          <div class="cert-item">Policy & Public Administration <span class="cert-year">2025</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label reveal">
+          <div class="section-label-line"></div>
+          <span>Contact</span>
+        </div>
+        <h2 class="section-title-light reveal reveal-delay-1">Let's build<br><em>something great</em></h2>
+        <p class="reveal reveal-delay-2" style="color:rgba(255,255,255,0.5); font-size:15px; line-height:1.8; margin-top:20px; margin-bottom:28px;">
+          I'm actively seeking senior communications, brand management, and public affairs roles across India. If you're looking for someone who brings international perspective, proven results, and a genuine passion for storytelling — let's talk.
+        </p>
+        <div class="availability-badge reveal reveal-delay-3">
+          <div class="badge-dot"></div>
+          <span class="badge-text">Available for immediate relocation · Pan-India</span>
+        </div>
+      </div>
+
+      <div class="contact-links reveal reveal-delay-2">
+        <div class="contact-item">
+          <div class="contact-item-label">Email</div>
+          <div class="contact-item-val">m3shaji11@gmail.com</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-label">Phone</div>
+          <div class="contact-item-val">+91 7760761899</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-label">LinkedIn</div>
+          <div class="contact-item-val">linkedin.com/in/maria-shaji</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-label">Location</div>
+          <div class="contact-item-val">Open to Pan-India Relocation</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-label">Targeting</div>
+          <div class="contact-item-val">Corporate Comms · Brand · Public Affairs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-copy">© 2025 Maria Shaji · All rights reserved</div>
+  <div class="footer-logo">Maria <span>Shaji</span></div>
+</footer>
+
+<script>
+// ── Experience tabs ────────────────────────────────────────────────
+function showExp(index, el) {
+  document.querySelectorAll('.exp-entry').forEach(e => e.classList.remove('active'));
+  document.querySelectorAll('.exp-nav-item').forEach(e => e.classList.remove('active'));
+  document.getElementById('exp-' + index).classList.add('active');
+  el.classList.add('active');
+}
+
+// ── Scroll reveal ──────────────────────────────────────────────────
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ── Nav active state on scroll ──────────────────────────────────────
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    if (window.scrollY >= section.offsetTop - 80) {
+      current = section.getAttribute('id');
+    }
+  });
+  navLinks.forEach(link => {
+    link.style.color = link.getAttribute('href') === '#' + current
+      ? 'var(--gold-lt)' : '';
+  });
+});
+</script>
+</body>
+</html>
